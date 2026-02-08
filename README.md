@@ -33,6 +33,9 @@ If you need help, please contact us via [GitHub Issues](https://github.com/dynat
 
 https://github.com/user-attachments/assets/25c05db1-8e09-4a7f-add2-ed486ffd4b5a
 
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdynatrace-mcp.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdynatrace-mcp?ref=badge_large)
+
 ## Quickstart
 
 You can add this MCP server to your MCP Client like VSCode, Claude, Cursor, Amazon Q, Windsurf, ChatGPT, or Github Copilot via the command is `npx -y @dynatrace-oss/dynatrace-mcp-server` (type: `stdio`). For more details, please refer to the [configuration section below](#configuration).
@@ -46,6 +49,7 @@ Once you are done, we recommend looking into [example prompts](#-example-prompts
 ## Architecture
 
 ![Architecture](https://github.com/dynatrace-oss/dynatrace-mcp/blob/main/assets/dynatrace-mcp-arch.png?raw=true)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdynatrace-mcp.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdynatrace-mcp?ref=badge_shield)
 
 ## Use cases
 
